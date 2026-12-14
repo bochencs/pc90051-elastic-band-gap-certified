@@ -1,0 +1,32 @@
+{
+  "small": {
+    "instance": "epoxy-wc",
+    "receipt": "small.json",
+    "options": []
+  },
+  "main": {
+    "instance": "epoxy-wc",
+    "receipt": "main-long.json",
+    "options": [
+      "--seconds",
+      "300",
+      "--work",
+      "40000000000"
+    ]
+  },
+  "identical": {
+    "instance": "identical",
+    "receipt": "identical.json",
+    "options": []
+  },
+  "strong3": {
+    "instance": "high-contrast",
+    "receipt": "strong3.json",
+    "options": [
+      "--seconds",
+      "300",
+      "--work",
+      "40000000000"
+    ]
+  }
+}

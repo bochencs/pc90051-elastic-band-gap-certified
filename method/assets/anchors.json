@@ -1,0 +1,59 @@
+[
+  {
+    "asset": "small",
+    "interval": [
+      "91/20",
+      "603/100"
+    ],
+    "materials": [
+      {
+        "density_kg_m3": "1180",
+        "poisson": "3679/10000",
+        "young_GPa": "21719/5000"
+      },
+      {
+        "density_kg_m3": "13800",
+        "poisson": "3459/10000",
+        "young_GPa": "3875559/10000"
+      }
+    ]
+  },
+  {
+    "asset": "main",
+    "interval": [
+      "207/50",
+      "293/50"
+    ],
+    "materials": [
+      {
+        "density_kg_m3": "1180",
+        "poisson": "3679/10000",
+        "young_GPa": "21719/5000"
+      },
+      {
+        "density_kg_m3": "13800",
+        "poisson": "3459/10000",
+        "young_GPa": "3875559/10000"
+      }
+    ]
+  },
+  {
+    "asset": "strong3",
+    "interval": [
+      "461/100",
+      "131/20"
+    ],
+    "materials": [
+      {
+        "density_kg_m3": "1000",
+        "poisson": "1/4",
+        "young_GPa": "2"
+      },
+      {
+        "density_kg_m3": "10000",
+        "poisson": "1/5",
+        "young_GPa": "200"
+      }
+    ]
+  }
+]

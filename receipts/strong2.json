@@ -1,0 +1,1 @@
+{"reason": "inertia enclosure: {\"error_bound\": 3.343557193203483e-05, \"negative\": 6, \"pivots\": 127488, \"protocol\": 1, \"reason\": \"backward_error_exceeds_shift\", \"shift_lower\": 1.9999999999999998e-05, \"status\": \"inconclusive\", \"work\": 12612713392}", "status": "inconclusive", "valid": null}

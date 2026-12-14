@@ -1,0 +1,60 @@
+[
+  {
+    "case": "epoxy-wc",
+    "selected": "main",
+    "seconds": [
+      0.04486,
+      0.04444
+    ],
+    "sha256": {
+      "structure.json": "2b63dabfae10522eb9de2de520af822d635df318479ebcef3c6e8889145a5e0c",
+      "certificate.json": "bb847891165b9496489b6a00c4dfc05100ac989662608baba73e3452bf0fb29e"
+    }
+  },
+  {
+    "case": "identical",
+    "selected": "identical",
+    "seconds": [
+      0.03073,
+      0.0308
+    ],
+    "sha256": {
+      "structure.json": "c0b8b3fae9f7bd10d4b1e12d5fcd15ef7409e13177032aefd6a97d453f5b97ae",
+      "certificate.json": "32eb613a756fe72ae42027b3dff7df55520cf91986df08ebf0d9430bb92635dc"
+    }
+  },
+  {
+    "case": "auxetic",
+    "selected": "unresolved",
+    "seconds": [
+      0.03071,
+      0.0301
+    ],
+    "sha256": {
+      "outcome.json": "b4e66ee5ca10136d81d1f555e74e219644bf98397824b5f4350773792c242945"
+    }
+  },
+  {
+    "case": "near-incompressible",
+    "selected": "unresolved",
+    "seconds": [
+      0.03064,
+      0.02959
+    ],
+    "sha256": {
+      "outcome.json": "b4e66ee5ca10136d81d1f555e74e219644bf98397824b5f4350773792c242945"
+    }
+  },
+  {
+    "case": "high-contrast",
+    "selected": "strong3",
+    "seconds": [
+      0.0442,
+      0.04371
+    ],
+    "sha256": {
+      "structure.json": "854a8cfc799b90b11021af28c4db695b9b9ea01c4e57d1469f1702f2beeeb4bf",
+      "certificate.json": "2504ceac23a30a4179dfaccb51df099a4c4f723beea26d29d9b5313673ce35dd"
+    }
+  }
+]
